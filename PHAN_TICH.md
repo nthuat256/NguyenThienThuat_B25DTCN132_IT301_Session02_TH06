@@ -34,7 +34,7 @@ Cách một lượt duyệt chỉ giữ một biến `current`, mỗi giao dịc
 
 ## 4. Số đo trên máy thực hiện bài
 
-Phiên bản Python: Python 3 (môi trường thực thi bài tập). Thời gian đo bằng `timeit`, lấy trung bình mỗi lần gọi `balance` (10 lần lặp); kích thước lấy bằng `sys.getsizeof(book)`.
+Phiên bản Python: Python 3.13.5 (môi trường đo hiện tại). Thời gian đo bằng `timeit`, lấy trung bình mỗi lần gọi `balance` (10 lần lặp); kích thước lấy bằng `sys.getsizeof(book)`.
 
 | n | Tính số dư (ms) | getsizeof list sổ (byte) |
 |---:|---:|---:|
